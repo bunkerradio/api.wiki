@@ -103,7 +103,10 @@ http://localhost:5050/api/treble/lookup?search=track:Gods Plan artist:Drake albu
     "deezer_id": 533609232, deezer ID of the track
     "isrc": "USCM51800004", ISRC of the track
     "duration": 198973, duration in milliseconds
-    "popularity": 83, popularity of the track on Spotify, in percentage
+    "bpm": 85, bpm of track, will be 0 if not found
+    "gain": -1.4 the gain of the track (loudness)
+    "popularity": 83, the popularity of the track on Spotify, in percentage
+    "rank": 33061, Deezer track rank
     "preview": "https://cdns-preview-9.dzcdn.net/stream/c-9990cd5b96f85daf3f3dc57ed801a899-6.mp3", thirty second preview of the track
     "release_date": 1530230400, release date in unix time
     "problems": [ array of problems with the song. Possible errors: "explicit_lyrics", "explicit_cover"
