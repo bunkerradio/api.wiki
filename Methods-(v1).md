@@ -108,6 +108,7 @@ http://localhost:5050/api/treble/lookup?search=track:Gods Plan artist:Drake albu
     "popularity": 83, the popularity of the track on Spotify, in percentage
     "rank": 33061, Deezer track rank
     "preview": "https://cdns-preview-9.dzcdn.net/stream/c-9990cd5b96f85daf3f3dc57ed801a899-6.mp3", thirty second preview of the track
+    "lyrics": "Bla Bla Bla", lyrics of song
     "release_date": 1530230400, release date in unix time
     "problems": [ array of problems with the song. Possible errors: "explicit_lyrics", "explicit_cover"
       {
