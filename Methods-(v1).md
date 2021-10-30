@@ -39,15 +39,30 @@ http://localhost:5050/api/treble/stats
 Lookup song data using the Deezer & Spotify API. An alternative to xonos.tools
 
 #### Query Parameters
-`track`: track name
+`search`: the search to conduct.
 
-`artist`: artist name
 
-`isrc`: ISRC code (optional)
+Possible field filters:
+
+`track:<String>`: Track name
+
+`artist:<String>`: Artist name
+
+`album:<String>`: Album name
+
+`isrc:<String>`: ISRC ID
+
+`genre:<String>`: Genre name
+
+`year:<String>`: Year number
+
+
+You can also use the NOT operator to exclude keywords from your search.
+
 
 #### Example Request
 ```
-http://localhost:5050/api/treble/lookup?track=Gods%20Plan&artist=Drake
+http://localhost:5050/api/treble/lookup?search=track:Gods Plan artist:Drake album:Scorpion NOT track:f
 ```
 
 #### Response Breakdown
