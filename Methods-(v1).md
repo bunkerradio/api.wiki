@@ -43,6 +43,8 @@ Lookup song data using the Deezer & Spotify API. An alternative to xonos.tools
 
 `artist`: artist name
 
+`isrc`: ISRC code (optional)
+
 #### Example Request
 ```
 http://localhost:5050/api/treble/lookup?track=Gods%20Plan&artist=Drake
