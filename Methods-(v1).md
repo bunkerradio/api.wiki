@@ -70,7 +70,6 @@ http://localhost:5050/api/treble/lookup?search=track:Gods Plan artist:Drake albu
 ```json
 {
   "success": true, if there is an error or not
-  "accuracy": 90, accuracy of the result search, in percentage
   "result": {
     "title": "God's Plan", title of track
     "artist": {
