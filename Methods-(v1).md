@@ -65,6 +65,16 @@ You can also use the NOT operator to exclude keywords from your search.
 http://localhost:5050/api/treble/lookup?search=track:Gods Plan artist:Drake album:Scorpion NOT track:f
 ```
 
+#### JQuery Exmaple
+```js
+let search = encodeURIComponent("track:Gods Plan artist:Drake");
+$.getJSON(`https://bunker.dance/api/treble/lookup?search=${search}`, (track) => {
+    console.log(track)
+})
+```
+
+Note: the `encodeURIComponent` function is crucial to allow `/`'s and other URL characters into the search.
+
 #### Response Breakdown
 
 ```json
@@ -107,8 +117,8 @@ http://localhost:5050/api/treble/lookup?search=track:Gods Plan artist:Drake albu
     "gain": -1.4 the gain of the track (loudness)
     "popularity": 83, the popularity of the track on Spotify, in percentage
     "rank": 33061, Deezer track rank
-    "preview": "https://cdns-preview-9.dzcdn.net/stream/c-9990cd5b96f85daf3f3dc57ed801a899-6.mp3", thirty second preview of the track
-    "lyrics": "Bla Bla Bla", lyrics of song
+    "preview": "https://cdns-preview-9.dzcdn.net/stream/c-9990cd5b96f85daf3f3dc57ed801a899-6.mp3", thirty-second preview of the track
+    "lyrics": "Bla Bla Bla", lyrics of the song
     "release_date": 1530230400, release date in unix time
     "problems": [ array of problems with the song. Possible errors: "explicit_lyrics", "explicit_cover"
       {
