@@ -112,7 +112,7 @@ Note: the `encodeURIComponent` function is crucial to allow `/`'s and other URL 
     "spotify_id": "6DCZcSspjsKoFjzjrWoCdn", spotify ID of the track (https://open.spotify.com/track/<id here>)
     "deezer_id": 533609232, deezer ID of the track (https://deezer.com/track/<id here>)
     "musixmatch_id": 153545185, musixmatch id of track (https://musixmatch.com/track/<id here>)
-    "soundcloud_id": 0, zero if not found (very loose)
+    "soundcloud_id": false, false if not found (very loose)
     "isrc": "USCM51800004", ISRC of the track
     "duration": 198973, duration in milliseconds
     "bpm": 85, bpm of track, will be 0 if not found
