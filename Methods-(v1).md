@@ -11,7 +11,7 @@ http://localhost:5050/api/treble/stats
 
 ```json
 {
-  "success": true, weather the response has an error
+  "success": true, whether the response has an error
   "song": {
     "title": "Power", song title
     "artist": "Brad Wood (UK)", artist title
