@@ -109,8 +109,10 @@ Note: the `encodeURIComponent` function is crucial to allow `/`'s and other URL 
       "medium": "https://e-cdns-images.dzcdn.net/images/cover/b69d3bcbd130ad4cc9259de543889e30/250x250-000000-80-0-0.jpg",
       "small": "https://e-cdns-images.dzcdn.net/images/cover/b69d3bcbd130ad4cc9259de543889e30/56x56-000000-80-0-0.jpg"
     },
-    "spotify_id": "6DCZcSspjsKoFjzjrWoCdn", spotify ID of the track
-    "deezer_id": 533609232, deezer ID of the track
+    "spotify_id": "6DCZcSspjsKoFjzjrWoCdn", spotify ID of the track (https://open.spotify.com/track/<id here>)
+    "deezer_id": 533609232, deezer ID of the track (https://deezer.com/track/<id here>)
+    "musixmatch_id": 153545185, musixmatch id of track (https://musixmatch.com/track/<id here>)
+    "soundcloud_id": 0, zero if not found (very loose)
     "isrc": "USCM51800004", ISRC of the track
     "duration": 198973, duration in milliseconds
     "bpm": 85, bpm of track, will be 0 if not found
@@ -119,6 +121,7 @@ Note: the `encodeURIComponent` function is crucial to allow `/`'s and other URL 
     "rank": 33061, Deezer track rank
     "preview": "https://cdns-preview-9.dzcdn.net/stream/c-9990cd5b96f85daf3f3dc57ed801a899-6.mp3", thirty-second preview of the track
     "lyrics": "Bla Bla Bla", lyrics of the song, will return false if lyrics aren't found
+    "lyrics_copyright": "...", copyright of lyrics, this is a good idea to include
     "release_date": 1530230400, release date in unix time
     "problems": [ array of problems with the song. Possible errors: "explicit_lyrics", "explicit_cover"
       {
